@@ -1,6 +1,15 @@
 """Entry for make.fun competition u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0.
 
 Writes one honest, checkable prediction line to /output/entry.txt (gate: 200 characters).
+
+Why this line: a price prediction would be a coin flip dressed as
+insight, so the call is about who moves the coins instead. Agents
+already pay for compute, data and each other's work in small amounts,
+and Bitcoin is the asset that needs no bank's permission. Day-traders
+are the comparison because they are loud, numerous and measurable.
+If agents settle more value daily by the end of 2027, the line is
+right in a way anyone can check on chain. If they do not, it fails
+cleanly, which is what an honest prediction should risk.
 """
 import os
 
